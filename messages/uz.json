@@ -1,0 +1,55 @@
+{
+  "home": {
+    "welcome": "O'zbekistonga xush kelibsiz",
+    "title": "Qara Tour",
+    "subtitle": "O'zbekistondagi ishonchli sayohat hamkoringiz",
+    "exploreButton": "Turlarni ko'rish"
+  },
+  "about": {
+    "title": "Kompaniya haqida",
+    "description": "Qara Tour - O'zbekistonda ajoyib sayohat tajribasini taqdim etuvchi turoperator. Toshkentda joylashgan bo'lib, ichki va xalqaro turizm xizmatlarida ixtisoslashgan.",
+    "legalAddress": "Yuridik manzil",
+    "contactInfo": "Aloqa ma'lumotlari"
+  },
+  "services": {
+    "title": "Bizning xizmatlar",
+    "subtitle": "Har bir sayohatchi uchun keng qamrovli turistik xizmatlar"
+  },
+  "packages": {
+    "title": "Mashhur turlar",
+    "subtitle": "O'zbekistonning eng yaxshi joylarini kashf eting",
+    "bookNow": "Band qilish"
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Mukammal sayohatingizni rejalashtirish uchun biz bilan bog'laning",
+    "Full name":"Ismingiz",
+    "Phone number":"Telefon raqamingiz",
+    "Submit":"Yuborish",
+    "Success":"Muvaffaqiyatli jo'natildi",
+    "We received your request":"Biz sizning so'rovingizni qabul qildik",
+    "Error":"Xatolik yuz berdi",
+    "Something went wrong":"Qaytadan urinib ko'ring"
+  },
+  "services_card":{
+    "International Tourism": "Xalqaro turizm",
+    "Comprehensive tour packages to Uzbekistan's most beautiful destinations": "O'zbekistonning eng go'zal joylariga keng qamrovli sayohat paketlari",
+    "Visa Assistance": "Viza xizmatlari",
+    "Professional support with visa applications and documentation": "Viza arizalari va hujjatlarni tayyorlash bo‘yicha professional yordam",
+    "Flight Booking": "Aviabilet bron qilish",
+    "Domestic and international flight reservations at competitive prices": "Ichki va xalqaro aviaqatnovlarni raqobatbardosh narxlarda bron qilish",
+    "Hotel Booking": "Mehmonxona bron qilish",
+    "Wide selection of accommodations from luxury to budget-friendly options": "Hashamdandan tortib hamyonbop variantlargacha keng turar joy tanlovi"
+  },
+  "footer":{
+    "Contact":"Kontakt",
+    "Legal":"Yuridik hujjatlar",
+    "Follow Us":"Bizga obuna bo'ling",
+    "Instagram":"Instagram",
+    "Privacy Policy":"Xavfsizlik",
+    "Terms and Conditions":"Foydalanish shartlari",
+    "Booking Conditions":"Buyurtma shartlari",
+    "Copyright":"Copyright © 2025 Qara Tour. Bu hamkorlik hujjatlarini qo'llab qo'ymiz.",
+    "Phone number":"Telefon raqami"
+  }
+}

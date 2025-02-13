@@ -1,0 +1,56 @@
+{
+  "home": {
+    "welcome": "Добро пожаловать в Узбекистан",
+    "title": "Qara Tour",
+    "subtitle": "Ваш надежный партнер в Узбекистане",
+    "exploreButton": "Изучить туры"
+  },
+  "about": {
+    "title": "О нашей компании",
+    "description": "Qara Tour - это туроператор, предоставляющий исключительные туристические услуги в Узбекистане. Базируясь в Ташкенте, мы специализируемся на внутреннем и международном туризме.",
+    "legalAddress": "Юридический адрес",
+    "contactInfo": "Контактная информация"
+  },
+  "services": {
+    "title": "Наши услуги",
+    "subtitle": "Комплексные туристические услуги для каждого путешественника"
+  },
+  "packages": {
+    "title": "Популярные туры",
+    "subtitle": "Откройте для себя лучшее в Узбекистане",
+    "bookNow": "Забронировать"
+  },
+  "contact": {
+    "title": "Свяжитесь с нами",
+    "subtitle": "Свяжитесь с нами, чтобы спланировать идеальное путешествие",
+    "Full name":"ФИО",
+    "Phone number":"Номер телефона",
+    "Submit":"Отправить",
+    "Success":"Успешно",
+    "We received your request":"Мы получили ваш запрос",
+    "Error":"Ошибка",
+    "Something went wrong":"Что-то пошло не так"
+  },
+  "services_card":{
+    "International Tourism": "Международный туризм",
+    "Comprehensive tour packages to Uzbekistan's most beautiful destinations": "Комплексные туры по самым красивым местам Узбекистана",
+    "Visa Assistance": "Помощь в получении визы",
+    "Professional support with visa applications and documentation": "Профессиональная поддержка при подаче визовых заявлений и оформлении документов",
+    "Flight Booking": "Бронирование авиабилетов",
+    "Domestic and international flight reservations at competitive prices": "Бронирование внутренних и международных авиарейсов по выгодным ценам",
+    "Hotel Booking": "Бронирование отелей",
+    "Wide selection of accommodations from luxury to budget-friendly options": "Широкий выбор вариантов размещения: от роскошных до бюджетных"
+  },
+  "footer":{
+    "Contact":"Контакты",
+    "Legal":"Юридическая информация",
+    "Follow Us":"Следите за нами",
+    "Instagram":"Instagram",
+    "Privacy Policy":"Политика конфиденциальности",
+    "Terms and Conditions":"Условия использования",
+    "Booking Conditions":"Условия бронирования",
+    "Copyright":"Copyright © 2025 Qara Tour. Все права защищены.",
+    "Phone number":"Номер телефона"
+  }
+
+}

@@ -1,0 +1,55 @@
+{
+  "home": {
+    "welcome": "Welcome to Uzbekistan",
+    "title": "Qara Tour",
+    "subtitle": "Your trusted travel partner in Uzbekistan",
+    "exploreButton": "Explore Tours"
+  },
+  "about": {
+    "title": "About Our Company",
+    "description": "Qara Tour is a dedicated tour operator providing exceptional travel experiences in Uzbekistan. Based in Tashkent, we specialize in both domestic and international tourism services.",
+    "legalAddress": "Legal Address",
+    "contactInfo": "Contact Information"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive tourism services for every traveler"
+  },
+  "packages": {
+    "title": "Popular Tour Packages",
+    "subtitle": "Discover the best of Uzbekistan",
+    "bookNow": "Book Now"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch to plan your perfect trip",
+    "Full name":"Full name",
+    "Phone number":"Phone number",
+    "Submit":"Submit",
+    "Success":"Success",
+    "We received your request":"We received your request",
+    "Error":"Error",
+    "Something went wrong":"Something went wrong"
+  },
+  "services_card":{
+    "International Tourism": "International Tourism",
+    "Comprehensive tour packages to Uzbekistan's most beautiful destinations":"Comprehensive tour packages to Uzbekistan's most beautiful destinations",
+    "Visa Assistance":"Visa Assistance",
+    "Professional support with visa applications and documentation":"Professional support with visa applications and documentation",
+    "Flight Booking":"Flight Booking",
+    "Domestic and international flight reservations at competitive prices":"Domestic and international flight reservations at competitive prices",
+    "Hotel Booking":"Hotel Booking",
+    "Wide selection of accommodations from luxury to budget-friendly options":"Wide selection of accommodations from luxury to budget-friendly options"
+  },
+  "footer":{
+    "Contact":"Contact",
+    "Legal":"Legal",
+    "Follow Us":"Follow Us",
+    "Instagram":"Instagram",
+    "Privacy Policy":"Privacy Policy",
+    "Terms and Conditions":"Terms and Conditions",
+    "Booking Conditions":"Booking Conditions",
+    "Copyright":"Copyright © 2025 Qara Tour. All rights reserved.",
+    "Phone number":"Phone number"
+  }
+}
