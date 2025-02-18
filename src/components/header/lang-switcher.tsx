@@ -31,8 +31,13 @@ export function LanguageSwitcher() {
     }
     return (
         <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon" className="w-10 h-10">
+            <DropdownMenuTrigger asChild aria-label="Language switcher">
+                <Button
+                    variant="ghost"
+                    size="icon"
+                    className="w-10 h-10"
+                    aria-label="Language switcher"
+                >
                     <Globe className="h-5 w-5" />
                 </Button>
             </DropdownMenuTrigger>
@@ -44,6 +49,7 @@ export function LanguageSwitcher() {
                             locale === lang.code && "text-primary"
                         }`}
                         onClick={() => changeLang(lang.code)}
+                        aria-label={lang.name}
                     >
                         {lang.name}
                     </DropdownMenuItem>
