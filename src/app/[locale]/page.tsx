@@ -41,6 +41,7 @@ export default async function Home() {
                             variant="default"
                             size="lg"
                             className="animate-slide-up"
+                            aria-label="Explore Packages"
                         >
                             {t("home.exploreButton")}
                         </Button>
@@ -77,7 +78,10 @@ export default async function Home() {
                                             {t("packages." + destination.key)}
                                         </h3>
                                         <a href="#contact">
-                                            <Button className="w-full mt-4">
+                                            <Button
+                                                className="w-full mt-4"
+                                                aria-label="Book Now"
+                                            >
                                                 {t("packages.bookNow")}
                                             </Button>
                                         </a>

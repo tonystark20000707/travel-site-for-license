@@ -75,7 +75,7 @@ export default async function LocaleLayout({
     const messages = await getMessages();
     const metadata = seoData[locale] || seoData.uz;
 
-    const siteUrl = `https://qaratour.uz/${locale}`;
+    const siteUrl = `https://qaratour.uz`;
 
     return (
         <html lang={locale} className="scroll-smooth">

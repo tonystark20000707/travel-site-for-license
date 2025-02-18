@@ -96,7 +96,11 @@ export default function Contact() {
                                     })}
                                 />
                             </div>
-                            <Button className="w-full" disabled={loading}>
+                            <Button
+                                aria-label="Submit"
+                                className="w-full"
+                                disabled={loading}
+                            >
                                 {t("Submit")}
                             </Button>
                         </form>
