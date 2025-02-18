@@ -13,6 +13,7 @@ export async function Header() {
                             className="w-28 sm:w-32 pt-4 -ml-3"
                             width={100}
                             height={100}
+                            loading="lazy"
                         />
                     </div>
 
