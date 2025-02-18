@@ -80,6 +80,11 @@ export default async function LocaleLayout({
                 <title>{metadata.title}</title>
                 <meta name="description" content={metadata.description} />
 
+                <meta
+                    name="google-site-verification"
+                    content="nm8yFPO2XZ7GHkR1a6LDmLUlHLOgXxAYT7gR_cV6C3E"
+                />
+
                 <link rel="canonical" href="https://qaratour.uz" />
                 <link
                     rel="alternate"
