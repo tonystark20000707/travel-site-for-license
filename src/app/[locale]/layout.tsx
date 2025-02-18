@@ -83,7 +83,7 @@ export default async function LocaleLayout({
                 <title>{metadata.title}</title>
                 <meta name="description" content={metadata.description} />
 
-                <link rel="canonical" href="https://qaratour.uz" />
+                <link rel="canonical" href={siteUrl} />
                 <link
                     rel="alternate"
                     href="https://qaratour.uz/uz"
