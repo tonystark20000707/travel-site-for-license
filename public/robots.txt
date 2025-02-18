@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://qaratour.uz
+
+# Sitemaps
+Sitemap: https://qaratour.uz/sitemap.xml

@@ -22,6 +22,7 @@ export default async function Home() {
                         alt="Beautiful Bukhara City"
                         fill
                         objectFit="cover"
+                        loading="lazy"
                     />
                     <div className="absolute inset-0 bg-black/60" />{" "}
                 </div>
@@ -46,43 +47,47 @@ export default async function Home() {
                     </a>
                 </div>
             </section>
-            <section id="packages" className="py-16 px-6 bg-white">
-                <div className="container mx-auto">
-                    <h2 className="text-3xl font-bold text-center mb-12">
-                        {t("packages.title")}
-                    </h2>
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 container mx-auto">
-                        {packages.map((destination) => (
-                            <Card
-                                key={destination.key}
-                                className="overflow-hidden glass-card"
-                            >
-                                <div className="aspect-video relative">
-                                    <Image
-                                        fill
-                                        src={destination.image}
-                                        alt={destination.key}
-                                        className="object-cover w-full h-full"
-                                    />
-                                </div>
-                                <div className="p-6">
-                                    <h3 className="text-xl font-semibold mb-2">
-                                        {destination.key}
-                                    </h3>
-                                    <p className="text-primary font-medium">
-                                        {destination.category}
-                                    </p>
-                                    <a href="#contact">
-                                        <Button className="w-full mt-4">
-                                            {t("packages.bookNow")}
-                                        </Button>
-                                    </a>
-                                </div>
-                            </Card>
-                        ))}
+            {packages.map((p) => (
+                <section
+                    key={p.title}
+                    id="packages"
+                    className="py-16 px-6 bg-white"
+                >
+                    <div className="container mx-auto">
+                        <h2 className="text-3xl font-bold text-center mb-12">
+                            {t(p.title)}
+                        </h2>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 container mx-auto">
+                            {p.tours.map((destination) => (
+                                <Card
+                                    key={destination.key}
+                                    className="overflow-hidden glass-card"
+                                >
+                                    <div className="aspect-video relative">
+                                        <Image
+                                            fill
+                                            src={destination.image}
+                                            alt={destination.key}
+                                            className="object-cover w-full h-full"
+                                            loading="lazy"
+                                        />
+                                    </div>
+                                    <div className="p-6">
+                                        <h3 className="text-xl font-semibold mb-2">
+                                            {t("packages." + destination.key)}
+                                        </h3>
+                                        <a href="#contact">
+                                            <Button className="w-full mt-4">
+                                                {t("packages.bookNow")}
+                                            </Button>
+                                        </a>
+                                    </div>
+                                </Card>
+                            ))}
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
+            ))}
             <section id="services" className="py-20 bg-secondary">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
@@ -150,18 +155,37 @@ const services = [
 
 const packages = [
     {
-        key: "Turkey",
-        image: "https://images.unsplash.com/photo-1589561454226-796a8aa89b05",
-        category: "international",
+        title: "packages.subtitle",
+        tours: [
+            {
+                key: "Tashkent",
+                image: "https://cdn2.wanderlust.co.uk/media/1006/mosque-2.jpg?anchor=center&format=auto&height=0&mode=crop&quality=90&rnd=132155220720000000&width=1920",
+            },
+            {
+                key: "Samarkand",
+                image: "https://cdn.odysseytraveller.com/app/uploads/2019/07/registan-square-samarkand.jpg",
+            },
+            {
+                key: "Bukhara",
+                image: "https://minzifatravel.com/wp-content/uploads/2021/04/bukhara.jpg",
+            },
+        ],
     },
     {
-        key: "Dubai",
-        image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
-        category: "international",
-    },
-    {
-        key: "Malaysia",
-        image: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07",
-        category: "international",
+        title: "packages.title",
+        tours: [
+            {
+                key: "Turkey",
+                image: "https://images.unsplash.com/photo-1589561454226-796a8aa89b05",
+            },
+            {
+                key: "Dubai",
+                image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+            },
+            {
+                key: "Malaysia",
+                image: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07",
+            },
+        ],
     },
 ];

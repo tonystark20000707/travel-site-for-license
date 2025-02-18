@@ -18,7 +18,13 @@
   "packages": {
     "title": "Popular Tour Packages",
     "subtitle": "Discover the best of Uzbekistan",
-    "bookNow": "Book Now"
+    "bookNow": "Book Now",
+    "Tashkent":"Tashkent",
+    "Samarkand":"Samarkand",
+    "Bukhara":"Bukhara",
+    "Turkey":"Turkey",
+    "Dubai":"Dubai",
+    "Malaysia":"Malaysia"
   },
   "contact": {
     "title": "Contact Us",

@@ -18,7 +18,13 @@
   "packages": {
     "title": "Mashhur turlar",
     "subtitle": "O'zbekistonning eng yaxshi joylarini kashf eting",
-    "bookNow": "Band qilish"
+    "bookNow": "Band qilish",
+    "Tashkent":"Toshkent",
+    "Samarkand":"Samarqand",
+    "Bukhara":"Buxoro",
+    "Turkey":"Turkiya",
+    "Dubai":"Dubay",
+    "Malaysia":"Malayziya"
   },
   "contact": {
     "title": "Biz bilan bog'laning",

@@ -5,6 +5,7 @@ const withNextIntl = createNextIntlPlugin();
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images:{
+        domains:['qaratour.uz'],
         remotePatterns: [
             {
                 protocol: 'https',
@@ -13,6 +14,18 @@ const nextConfig = {
             {
                 protocol: 'https',
                 hostname: 'images.unsplash.com',
+            },
+            {
+                protocol:'https',
+                hostname:"cdn.odysseytraveller.com"
+            },
+            {
+                protocol:"https",
+                hostname:"cdn2.wanderlust.co.uk"
+            },
+            {
+                protocol:"https",
+                hostname:"minzifatravel.com"
             }
           ]
     }
