@@ -41,6 +41,9 @@ export const metadata: Metadata = {
             "O‘zbekistonning eng yaxshi sayohat xizmatlaridan foydalaning!",
         images: ["/images/qaratour-preview.jpg"],
     },
+    alternates: {
+        canonical: "https://qaratour.uz",
+    },
 };
 
 const seoData = {
@@ -142,7 +145,7 @@ export default async function LocaleLayout({
                         ],
                         contactPoint: {
                             "@type": "ContactPoint",
-                            telephone: "+998-90-123-45-67",
+                            telephone: "+998-90-318-61-11",
                             contactType: "customer service",
                             availableLanguage: ["Uzbek", "Russian", "English"],
                         },
