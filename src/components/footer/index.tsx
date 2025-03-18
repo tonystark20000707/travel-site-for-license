@@ -9,10 +9,30 @@ export default async function Footer() {
                 <div className="flex flex-wrap gap-8 justify-between w-full">
                     <div>
                         <h3 className="font-bold mb-4">{t("Contact")}</h3>
-                        <p className="text-sm opacity-80 font-medium">
-                            {t("Phone number")}:{" "}
-                            <a href="tel: +998903186111">+998 90 318 61 11</a>
-                        </p>
+                        <div className="space-y-2">
+                            <p className="text-sm opacity-80 font-medium">
+                                {t("Director")}: {t("director_name")}
+                            </p>
+                            <p className="text-sm opacity-80 font-medium">
+                                {t("Phone number")}:{" "}
+                                <a href="tel: +998903186111">
+                                    +998 90 318 61 11
+                                </a>
+                            </p>
+                            <p className="text-sm opacity-80 font-medium">
+                                {t("Email")}:{" "}
+                                <a href="mailto:samatov_xudoyberdi@mail.ru">
+                                    samatov_xudoyberdi@mail.ru
+                                </a>
+                            </p>
+                            <div className="text-sm opacity-80 font-medium flex items-center gap-1">
+                                <p>{t("Address")}: </p>
+                                <address>{t("address")}</address>
+                            </div>
+                            <p className="text-sm opacity-80 font-medium">
+                                {t("Work Time")}: 9:00 - 18:00
+                            </p>
+                        </div>
                     </div>
                     <div>
                         <h3 className="font-bold mb-4">{t("Legal")}</h3>

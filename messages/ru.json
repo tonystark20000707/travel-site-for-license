@@ -56,7 +56,13 @@
     "Terms and Conditions":"Условия использования",
     "Booking Conditions":"Условия бронирования",
     "Copyright":"Copyright © 2025 Qara Tour. Все права защищены.",
-    "Phone number":"Номер телефона"
+    "Phone number":"Номер телефона",
+    "Email":"Электронная почта",
+    "Address":"Адрес",
+    "address":"Ташкент, Янгихойот, Узар 7",
+    "Director":"Директор",
+    "director_name":"Худойберди Саматов",
+    "Work Time":"Рабочее время"
   }
 
 }
