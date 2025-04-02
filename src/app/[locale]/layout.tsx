@@ -47,7 +47,7 @@ const seoData = {
     uz: {
         title: "Qara Tour - Eng Ishonchli Sayohat Xizmati",
         description:
-            "O‘zbekistondagi eng yaxshi sayohat xizmatlari. Qara Tour bilan sayohatingizni rejalashtiring!",
+            "O'zbekistondagi eng yaxshi sayohat xizmatlari. Qara Tour bilan sayohatingizni rejalashtiring!",
     },
     ru: {
         title: "Qara Tour - Надежный туристический сервис",
