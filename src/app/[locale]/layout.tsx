@@ -81,6 +81,11 @@ export default async function LocaleLayout({
                 <meta name="description" content={metadata.description} />
 
                 <meta
+                    name="facebook-domain-verification"
+                    content="il47iliwykr63idc2og061833v4ouf"
+                />
+
+                <meta
                     name="google-site-verification"
                     content="nm8yFPO2XZ7GHkR1a6LDmLUlHLOgXxAYT7gR_cV6C3E"
                 />
