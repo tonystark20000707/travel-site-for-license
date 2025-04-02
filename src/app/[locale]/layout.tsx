@@ -41,6 +41,10 @@ export const metadata: Metadata = {
             "O‘zbekistonning eng yaxshi sayohat xizmatlaridan foydalaning!",
         images: ["/images/qaratour-preview.jpg"],
     },
+    other: {
+        "google-site-verification":
+            "nm8yFPO2XZ7GHkR1a6LDmLUlHLOgXxAYT7gR_cV6C3E",
+    },
 };
 
 const seoData = {
